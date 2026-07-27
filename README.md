@@ -1,3 +1,28 @@
+
+
+## 기술 스택
+
+- Python
+- Streamlit
+- pandas (`import pandas as pd`)
+- 데이터베이스
+- `.venv` 가상환경
+
+## 시작하기
+
+PowerShell에서 프로젝트 폴더로 이동한 뒤 아래 명령을 실행합니다.
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+pip install pandas
+streamlit run app.py
+```
+
+브라우저에서 Streamlit이 안내하는 주소(기본값 `http://localhost:8501`)를 엽니다.
+
+> 구현에 사용하는 데이터베이스 종류와 연결 라이브러리는 수업에서 배운 방식에 맞춰 `requirements.txt`에 추가합니다. `pandas`도 함께 기록해 팀원들이 동일한 환경을 사용할 수 있게 합니다.
+
 ## 각자 파일 및 폴더명 설정방법
 1. app_pages 폴더 밑에 본인들의 이니셜 이름으로 폴더를 생성.
 2. 각자 본인 이니셜폴더 안에서 파일을 생성.
