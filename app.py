@@ -17,7 +17,7 @@ coffee_chart_page = st.Page("app_pages/CDN/chart_df.py")
 coffee_menu = st.Page("app_pages/CDN/menu.py")
 coffee_survey = st.Page("app_pages/CDN/survey.py")
 pages = [home_page, login_page, signup_page,coffee_chart_page,coffee_menu,coffee_survey]
-
+# 페이지추가
 
 
 navigation = st.navigation(pages, position="hidden")
