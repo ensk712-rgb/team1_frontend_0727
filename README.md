@@ -27,4 +27,8 @@
 
 - PowerShell에서 가상환경 활성화가 제한되면 현재 터미널에서 `Set-ExecutionPolicy -Scope Process Bypass`를 실행한 뒤 다시 활성화합니다.
 - `ModuleNotFoundError: No module named 'pandas'`가 나타나면 가상환경을 활성화한 상태에서 `pip install pandas`를 실행합니다.
+<<<<<<< HEAD
 - Streamlit 실행을 끝내려면 터미널에서 `Ctrl + C`를 누릅니다.
+=======
+- Streamlit 실행을 끝내려면 터미널에서 `Ctrl + C`를 누릅니다.
+>>>>>>> 5d8efd3c040271ce1c9c9c9bd46c4e8cc0c84a3d
