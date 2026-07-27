@@ -1,7 +1,7 @@
 import pandas as pd
 import streamlit as st
-from chart_df import 카테고리분석
-from menu import menus
+from app_pages.idh.chart_df import 카테고리분석
+from app_pages.idh.menu import menus
 
 st.title("햄버거 메뉴 조회")
 
