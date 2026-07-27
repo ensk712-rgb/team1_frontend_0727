@@ -13,7 +13,10 @@ st.set_page_config(
 home_page = st.Page("app_pages/01_home.py", default=True)
 login_page = st.Page("app_pages/00_login.py")
 signup_page = st.Page("app_pages/02_signup.py")
-pages = [home_page, login_page, signup_page]
+coffee_chart_page = st.Page("app_pages/CDN/chart_df.py")
+coffee_menu = st.Page("app_pages/CDN/menu.py")
+coffee_survey = st.Page("app_pages/CDN/survey.py")
+pages = [home_page, login_page, signup_page,coffee_chart_page,coffee_menu,coffee_survey]
 
 
 
