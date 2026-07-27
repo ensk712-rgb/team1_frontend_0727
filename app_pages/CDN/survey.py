@@ -2,19 +2,31 @@ import streamlit as st
 
 st.title("🤎카페 메뉴 설문지🤍")
 
-with st.form("survey_form"):  
-    name = st.text_input("이름")  
-    topic = st.selectbox("가장 어려웠던 주제", ["실행", "입력", "레이아웃", "표", "차트"])  
-    satisfaction = st.slider("수업 만족도", min_value=1, max_value=5, value=3)  
-    comment = st.text_area("추가 의견") 
-    submitted = st.form_submit_button("설문 제출")
+def clear_state():
+    st.session_state["coffee"] = "" 
+    st.session_state["price"] = ""
+    st.session_state["category"] = ""
+    st.session_state["option"] = ""
 
-if submitted:  # 제출 버튼을 누른 뒤에만 설문 결과를 화면에 표시합니다.
-    st.subheader("설문 결과")  # 결과 영역의 제목을 표시합니다.
-    st.write(f"이름: {name if name else '미입력'}")  # 이름이 비어 있으면 '미입력'으로 표시합니다.
-    st.write(f"어려웠던 주제: {topic}")  # 선택한 주제를 화면에 출력합니다.
-    st.write(f"만족도: {satisfaction}점")  # 슬라이더로 선택한 만족도 점수를 화면에 출력합니다.
-    if comment:  # 추가 의견이 입력된 경우에만 의견 내용을 표시합니다.
-        st.caption(comment)  # 보조 설명 형태로 추가 의견을 표시합니다.
+with st.form("coffee_form"):
+    quantity = st.number_input("수량",min_value=1,value=1)
+    menu = st.text_input("메뉴 이름")
+    size = st.selectbox("음료 크기",["레귤러","벤티","그란데"])
+    toppings = st.multiselect(
+        "추가 토핑",
+        ["아이스크림","휘핑크림","연하게","1샷추가","2샷추가"]
+    )
+    take_away = st.checkbox("포장인가요?")
+    review = st.slider("설문 만족도",min_value=0,max_value=100,value=50)
+    request = st.text_area("요청 사항")
+
+    left_col, right_col = st.columns(2)
+    with left_col:
+        submit = st.form_submit_button("제출")
+    with right_col:
+        reset = st.form_submit_button("초기화",on_click= clear_state)
+if submit:
+    st.subheader(f"당신이 선택한 커피는 {st.session_state.coffee}")
+    st.caption("맛있게 드세요!!☕")
 else:  # 아직 제출 버튼을 누르지 않은 상태라면 안내 메시지를 표시합니다.
     st.info("설문 내용을 입력한 뒤 '설문 제출' 버튼을 눌러 주세요.")
