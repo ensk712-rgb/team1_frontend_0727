@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # coffee order
+=======
+# coffe order
+>>>>>>> origin/tkhan
 import streamlit as st  
 
 def init_state():
