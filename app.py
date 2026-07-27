@@ -38,12 +38,12 @@ fruit_chart = st.Page(
 )
 fassion_survey = st.Page(
     "app_pages/dy/survey.py",
-    title="패션 설문조사"
+    title="패션 설문조사",
     url_path="fassion-survey"
 )
 fassion_select = st.Page(
     "app_pages/dy/menu.py",
-    title="패션코디"
+    title="패션코디",
     url_path="fassion-select"
 )
 fassion_total = st.Page(
